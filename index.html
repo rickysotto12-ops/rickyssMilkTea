@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ricky's Milkea - milk tea café in Dalaguete, Cebu. Fresh milk tea, special offers and new flavors.">
+    <title>Home | Ricky's Milkea | Milk Tea Café</title>
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🧋%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="promo-bar">🎉 Special offer: use code <strong>SWEET10</strong> for 10% off orders of ₱250+ <a href="index.html#offers">Get it →</a></div>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+
+            <a href="index.html#home" class="logo">
+                <span class="logo-icon"><img src="logo.png" alt="" onerror="this.replaceWith(document.createTextNode('🧋'))"></span>
+                <span>Ricky's <strong>Milkea</strong></span>
+            </a>
+
+            <nav class="navbar" id="navbar" aria-label="Main navigation">
+                <a href="index.html#home" class="nav-link active">Home</a>
+                <a href="menu.html#menu" class="nav-link">Menu</a>
+                <a href="about.html#about" class="nav-link">About Us</a>
+                <a href="about.html#location" class="nav-link">Location</a>
+                <a href="about.html#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="cart-button" id="cartButton">
+                <span>🛒</span>
+                Cart <span class="cart-count" id="cartCount">0</span>
+            </button>
+
+            <button class="login-button" id="loginButton" aria-label="Login or account">
+                👤 <span class="login-label" id="loginLabel">Login</span>
+            </button>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main id="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-decoration circle-one"></div>
+        <div class="hero-decoration circle-two"></div>
+        <div class="hero-decoration circle-three"></div>
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="small-label">A LITTLE CUP OF HAPPINESS</span>
+
+                <h1>
+                    Sip Something
+                    <span>Wonderful.</span>
+                </h1>
+
+                <p>
+                    Your favorite milk tea moments start here.
+                    Enjoy creamy flavors, delicious toppings,
+                    and refreshing drinks made with love.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="menu.html#menu" class="btn btn-primary">Explore Menu ↗</a>
+                    <a href="about.html#about" class="btn btn-outline">Discover Us</a>
+                </div>
+
+                <div class="hero-rating">
+                    <span>★★★★★</span>
+                    <p>Made with love in every cup</p>
+                </div>
+
+            </div>
+
+            <div class="hero-image" id="heroImage">
+                <div class="hero-image-circle">
+                    <!-- Hero picture: put hero-drink.png in the same folder. It sits INSIDE the circle, so it is always centered in it
+                         (the drawn cup below shows until the picture loads) -->
+                    <img class="hero-photo" src="hero-drink.png" alt="Ricky's Milkea"
+                        onload="document.getElementById('heroImage').classList.add('has-photo')">
+                </div>
+
+                <div class="hero-drink">
+                    <div class="drink-top"></div>
+                    <div class="drink-straw"></div>
+                    <div class="drink-cup">
+                        <span class="drink-logo">RM</span>
+                        <div class="pearls">
+                            <i></i><i></i><i></i><i></i><i></i>
+                            <i></i><i></i><i></i><i></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-label label-one">Fresh &amp; Creamy ✨</div>
+                <div class="floating-label label-two">Made with Love ♡</div>
+            </div>
+
+        </div>
+        <div class="wave wave-hero"></div>
+    </section>
+<!-- BENEFITS -->
+    <section class="benefits">
+        <div class="container benefits-grid">
+
+            <div class="benefit-card">
+                <span>🥛</span>
+                <div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Quality ingredients in every cup.</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <span>💗</span>
+                <div>
+                    <h3>Made with Love</h3>
+                    <p>Every drink is prepared with care.</p>
+                </div>
+            </div>
+
+            <div class="benefit-card">
+                <span>✨</span>
+                <div>
+                    <h3>Delicious Flavors</h3>
+                    <p>Something special for everyone.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+<!-- OFFERS SECTION -->
+    <section class="offer-section" id="offers">
+
+        <div class="container offer-container">
+
+            <div class="offer-content">
+                <span class="small-label">SPECIAL TREAT FOR YOU</span>
+
+                <h2>More Sips,<br><span>More Savings!</span></h2>
+
+                <p>
+                    Enjoy a special discount on qualifying orders.
+                    Treat yourself to your favorite milk tea!
+                </p>
+
+                <div class="coupon">
+                    <span>USE CODE</span>
+                    <strong>SWEET10</strong>
+                    <button id="copyCoupon">Copy Code</button>
+                </div>
+            </div>
+
+            <div class="offer-visual">
+                <div class="offer-circle">
+                    <span>10%</span>
+                    <small>OFF</small>
+                </div>
+                <div class="offer-emoji"><img src="offer-drink.png" alt="" onerror="this.replaceWith(document.createTextNode('🧋'))"></div>
+                <div class="offer-sparkle">✦</div>
+            </div>
+
+        </div>
+    </section>
+<!-- NEW ITEMS -->
+    <section class="new-section section-padding" id="new">
+        <div class="container">
+            <div class="section-heading">
+                <span class="small-label">JUST DROPPED</span>
+                <h2>New <span>Milkea</span> Items</h2>
+                <p>Fresh flavors, limited time. Be the first to try them!</p>
+            </div>
+            <div class="new-grid" id="newGrid"></div>
+        </div>
+    </section>
+
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+                <a href="index.html#home" class="logo">
+                    <span class="logo-icon"><img src="logo.png" alt="" onerror="this.replaceWith(document.createTextNode('🧋'))"></span>
+                    <span>Ricky's <strong>Milkea</strong></span>
+                </a>
+
+                <p>Making every sip a little sweeter.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html#home">Home</a>
+                <a href="menu.html#menu">Menu</a>
+                <a href="index.html#offers">Offers</a>
+                <a href="about.html#about">About Us</a>
+                <a href="about.html#location">Location</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <p>Facebook · Instagram · TikTok</p>
+                <p>Stay connected for updates and promotions.</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Ricky's Milkea. All Rights Reserved.</p>
+            <p>Made with ♡ and milk tea.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart">
+
+        <div class="cart-header">
+            <h2>Your Cart 🛒</h2>
+            <button id="closeCart" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="coupon-input">
+                <input type="text" id="couponInput" placeholder="Enter coupon code" aria-label="Coupon code">
+                <button id="applyCoupon">Apply</button>
+            </div>
+
+            <p class="coupon-message" id="couponMessage"></p>
+
+            <div class="total-row">
+                <span>Subtotal</span>
+                <strong id="subtotal">₱0.00</strong>
+            </div>
+
+            <div class="total-row">
+                <span>Discount</span>
+                <strong id="discount">₱0.00</strong>
+            </div>
+
+            <div class="total-row grand-total">
+                <span>Total</span>
+                <strong id="total">₱0.00</strong>
+            </div>
+
+            <button class="btn btn-primary checkout-button" id="checkoutButton">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CUSTOMIZATION MODAL -->
+    <div class="modal" id="customModal" role="dialog" aria-modal="true" aria-labelledby="customProductName">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeCustomModal" aria-label="Close">×</button>
+
+            <span class="small-label">PERSONALIZE YOUR DRINK</span>
+            <h2 id="customProductName">Customize Drink</h2>
+
+            <div class="custom-option">
+                <label for="sugarLevel">Sugar Level</label>
+                <select id="sugarLevel">
+                    <option>0%</option>
+                    <option>25%</option>
+                    <option selected>50%</option>
+                    <option>75%</option>
+                    <option>100%</option>
+                </select>
+            </div>
+
+            <div class="custom-option">
+                <label for="iceLevel">Ice Level</label>
+                <select id="iceLevel">
+                    <option>No Ice</option>
+                    <option>Less Ice</option>
+                    <option selected>Regular Ice</option>
+                </select>
+            </div>
+
+            <div class="custom-option">
+                <label>Extra Toppings</label>
+
+                <div class="topping-list" id="toppingList"></div>
+            </div>
+
+            <button class="btn btn-primary full-button" id="addCustomizedDrink">
+                Add to Cart
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- LOGIN / ACCOUNT MODAL -->
+    <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLoginModal" aria-label="Close">×</button>
+
+            <div id="authView">
+                <span class="small-label">WELCOME</span>
+                <h2 id="authTitle">Login</h2>
+                <p class="auth-note" id="authNote"></p>
+
+                <form id="authForm" novalidate>
+                    <div class="custom-option" id="authNameWrap" hidden>
+                        <label for="authName">Full Name</label>
+                        <input type="text" id="authName" placeholder="Enter your name">
+                    </div>
+                    <div class="custom-option">
+                        <label for="authEmail">Email</label>
+                        <input type="email" id="authEmail" placeholder="you@email.com">
+                    </div>
+                    <div class="custom-option">
+                        <label for="authPassword">Password</label>
+                        <input type="password" id="authPassword" placeholder="At least 6 characters">
+                    </div>
+                    <button type="submit" class="btn btn-primary full-button" id="authSubmit">Login</button>
+                </form>
+
+                <p class="auth-switch"><span id="authSwitchText">No account yet?</span>
+                    <button type="button" id="authSwitch">Register</button></p>
+            </div>
+
+            <div id="accountView" hidden>
+                <span class="small-label">MY ACCOUNT</span>
+                <h2>Hi, <span id="accountName"></span>!</h2>
+                <p id="accountEmail"></p>
+                <h3>Your Orders</h3>
+                <div id="orderList"></div>
+                <button class="btn btn-primary full-button" id="logoutButton">Log out</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout">
+
+        <div class="modal-content checkout-content">
+
+            <button class="modal-close" id="closeCheckoutModal" aria-label="Close">×</button>
+
+            <span class="small-label">ALMOST THERE!</span>
+            <h2>Complete Your Order</h2>
+
+            <form id="checkoutForm" novalidate>
+
+                <div class="custom-option">
+                    <label for="customerName">Full Name</label>
+                    <input type="text" id="customerName"
+                        placeholder="Enter your name">
+                </div>
+
+                <div class="custom-option">
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone"
+                        placeholder="e.g. 0912-345-6789">
+                </div>
+
+                <div class="custom-option">
+                    <label for="customerAddress">Delivery / Pickup Details</label>
+                    <textarea id="customerAddress"
+                        placeholder="Enter your address or pickup details"></textarea>
+                </div>
+
+                <div class="custom-option">
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod">
+                        <option>Cash</option>
+                        <option>GCash</option>
+                        <option>Maya</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary full-button">
+                    Place Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- RECEIPT MODAL -->
+    <div class="modal" id="receiptModal" role="dialog" aria-modal="true" aria-label="Order receipt">
+
+        <div class="modal-content receipt-content">
+
+            <div class="receipt-icon">✓</div>
+
+            <h2>Thank You!</h2>
+            <p>Your order has been placed. We will contact you soon to confirm it.</p>
+
+            <div id="receiptDetails" class="receipt-details"></div>
+
+            <button class="btn btn-primary full-button" id="finishOrder">
+                Done
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
